@@ -15,12 +15,12 @@
 4. Talk freely. The text below is a guide, not something to read word for word. Reading it aloud sounds like homework, and the rubric explicitly marks that down.
 5. Check the length is between 5 and 15 minutes, upload it, and submit at `university.tryprofound.com/certifications/marketing-engineering-concepts`.
 
-**Fill these in before recording (only you know them):** `[CASES_PER_WEEK]`, `[MINUTES_PER_CASE]`.
+**No numbers to fill in.** The hook below no longer uses a case count, so you never have to quote a volume you are not sure of. Only add one if you really know it.
 
 ---
 
 ### 0:00–0:45 · Slide 1: hook
-> "I'm Philippe, I run Reviewell in Belgium. Businesses come to us when they have a Google review they believe breaks Google's rules. We assess it and file it. I handle roughly [CASES_PER_WEEK] of these a week. I picked this workflow because when I actually watched myself do it, I found a step that should exist and never does: every case teaches us an answer that other business owners are looking for, and we throw it away."
+> "I'm Philippe, I run Reviewell. We're based in Belgium and work with businesses worldwide. Businesses come to us when they have a Google review they believe breaks Google's rules. We assess it and file it. Every case goes through my hands. I picked this workflow because when I actually watched myself do it, I found a step that should exist and never does: every case teaches us an answer that other business owners are looking for, and we throw it away."
 
 ### 0:45–2:00 · Slide 2: why this one
 > "I looked at four recurring workflows. Invoicing is weekly, but it's mostly rules, so automating it saves time and nothing new becomes possible. Status updates are already solved: every case gets a status link. The monthly blog is low complexity and the content is generic. That's the real problem, because it isn't connected to the questions people actually ask. Case intake is every week, it's the most complex, and it's the only one where systemising it creates something new: a stream of real, specific answers. That's why I chose it. The blog problem gets absorbed into it."
@@ -69,6 +69,5 @@
 ## Check before submitting
 - [ ] Your own voice, all the way through; no silent stretches longer than 10 seconds
 - [ ] The slides move along with the story (9 slides + the Profound tab)
-- [ ] The placeholders are filled in with real numbers
 - [ ] The stakeholder part is ~30 seconds without jargon
 - [ ] Length 5–15 minutes
