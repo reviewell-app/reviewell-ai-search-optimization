@@ -51,15 +51,44 @@
 > - "Step 10 is me: approve, edit or reject. Step 11 opens a pull request on the website. Step 12 re-checks the same question 30 days later."
 
 ### 7:30–9:00 · Slide 6: traps
-> Go through the traps one by one in your own words: order (PII first), messy multilingual input, multiplication (dedup on pattern, not on case), cold start (our tracked prompts are US English, so the Belgian baseline is built over time), and legal tone.
+Five traps, about 15–20 seconds each. For each one, say **what goes wrong** and **what in the plan prevents it**. That "problem → fix" pairing is what the graders look for. Point at each trap on the slide (or move your mouse over it) as you talk.
+
+> **Intro:** "When I sketched this, five things could break it. Each piece of the plan is there because of one of them."
+>
+> **1 · Order: PII first.** "The order matters more than any single step. If a model sees the raw case before the stripper, a client's name or a reviewer's name could end up in a public answer. So step 2 always runs first, and the writer in step 8 never gets the raw text, only the anonymised pattern."
+>
+> **2 · Messy data.** "Clients don't fill in neat forms. They write a few lines in Dutch, French or English, like 'this guy was never here'. So the classifier isn't allowed to invent categories. It outputs one of five fixed codes, or 'unclear'. And 'unclear' goes to me, never to the writer."
+>
+> **3 · Sequences multiply.** "One business sometimes gets five fake reviews in one weekend. That's five cases, but it's one pattern. If I deduplicate per case, I publish five almost identical FAQs. So step 5 compares on the policy pattern, not on the case."
+>
+> **4 · Cold start.** "Honest limitation: the prompts I track in Profound are US English. I have no baseline yet for Belgian or Dutch questions. So at first step 6 just asks 'are we cited at all?', and the 30-day re-check in step 12 builds that baseline over time."
+>
+> **5 · Legal tone.** "In our business you can never promise removal. Google decides, not us. So step 9 is a hard guardrail: anything that sounds like a guarantee, like 'we'll get it removed', is rejected before I even see the draft."
+>
+> **Bridge to slide 7:** "So that's the plan. Part of it already runs, let me show you."
+
+**Tips for this slide**
+- You don't have to do all five at equal length. If time is tight, spend longest on 1 (order) and 5 (legal tone). Those show you understand the real-world risk.
+- Use one concrete example per trap ("this guy was never here", "five reviews in one weekend"). Examples sound like experience, not homework.
+- Stuck? Fall back on: "What breaks here is X, so the plan does Y."
 
 ### 9:00–10:00 · Slide 7 + switch to the Profound tab
 > "Part of this already runs." **Switch to the Profound tab** and open the Citation Opportunity Qualifier run. Scroll through the result sheet.
 > "This agent looked for Dutch and Belgian pages where we could be cited. It checked eight and rejected three because they were competitor service pages, which was the right call. What broke the first time: agents don't remember previous runs, so dedup only works if you hand it the previous sheet. That's exactly why step 5 in my plan has an explicit answer library."
 > Back to the slides: "What isn't built yet: the stripper, the classifier and the trigger. I'm being upfront about that."
 
-### 10:00–10:40 · Slide 8: stakeholder version (say it slowly, ~30 sec)
-> Say the slide in your own words. No jargon: no "LLM", "nodes", "schema" or "API".
+### 10:00–10:40 · Slide 8: stakeholder version (~30 sec)
+This slide tests whether you can explain the idea to someone who doesn't care about tech, for example a manager or a business partner. Change your tone: slower, simpler, as if you're talking to a client across the table.
+
+> **Announce it:** "If I had to explain this to a manager in thirty seconds, I'd say:"
+>
+> "Every case we handle answers a question other business owners are asking right now, and more and more they ask ChatGPT instead of Google. Until now, those answers stayed in our case notes. With this, every closed case becomes a short, anonymous answer on our website. I check every one before it goes live, so the quality is always the same, and nobody has to sit down and write a blog. It's the same work we already do. It just also brings in the next client."
+
+**Tips for this slide**
+- **No jargon at all.** Don't say: LLM, model, agent, nodes, schema, API, pipeline, PII, citation, AEO. Say instead: "the system", "an anonymous answer", "shows up when people ask ChatGPT".
+- Three things the manager must hear: **what it is** (cases become public answers), **what's safe** (anonymous, I check every one), **what it brings** (new clients, no extra work).
+- Pause briefly before and after. It makes it clear this part is a different "mode".
+- Aim for 25–35 seconds. Rehearse this one twice, because it's the only part where timing really matters.
 
 ### 10:40–11:15 · Slide 9: what I'd still fix
 > "First thing I'd build is the stripper, and I'd test it on twenty old cases before automating anything else. Then a Belgian and Dutch prompt set. And I'd measure two numbers: answers published per month, and how many of those questions cite us after 30 days. Thanks."
