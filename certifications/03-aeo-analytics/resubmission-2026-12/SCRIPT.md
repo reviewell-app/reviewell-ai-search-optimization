@@ -8,7 +8,7 @@
 1. Chrome **Kippieg** profile → platform.tryprofound.com → Analytics → *Inzichten in answer engines* (Answer Engine Insights).
 2. Optional: switch the UI language to English (profile menu bottom left). That's nicer for English-speaking graders, but not required.
 3. Date range: **Gehele periode** (whole period, 6–12 Nov). Close the Aim chat panel on the right if it gets in the way.
-4. QuickTime → New Screen Recording, with your own microphone. Speak in English, freely, as an analyst ("I looked here because…").
+4. QuickTime → File → New Screen Recording, Options → your own microphone. Keep `FINDINGS.md` open on a second screen or your phone as the number cheat sheet. Speak in English, freely, as an analyst ("I looked here because…").
 5. Practise once without recording. Then record in one take; small slips are fine.
 
 ---
@@ -64,7 +64,14 @@
 > One, **earned**: get Reviewell into the business.com article and similar comparison lists. That targets the vendor prompt on Gemini and ChatGPT. The MarketMediaWire placement is paid PR; it's an option, but I'd label it honestly and weigh the budget.
 > Two, **owned**: one policy-to-evidence guide, a how-to format that cites Google's policy and the FTC rule, with a table: policy category, the evidence you need, and what is *not* enough. That targets the dispute prompt on ChatGPT.
 > Three, **social**: a short YouTube walkthrough for AI Overviews.
-> And one structural limit: this is US English data from one trial week, and our market is Belgium and the Netherlands. So step zero, before spending, is a Belgian/Dutch prompt set."
+> And one structural limit: this is US English data from one trial week. We're based in Belgium and work with clients worldwide, so step zero, before spending, is a prompt set beyond US English: Belgian and Dutch first, then other markets."
+>
+> **Close with what you already did (extra points, ~20 sec):** "And this isn't only a slide. In December I shipped recommendation two, the policy-to-evidence guide, in English, Dutch, French and German. I also shipped recommendation three: a short evidence walkthrough on YouTube, embedded in those guides. The earned pitch is drafted. I'll re-measure the same prompts at the end of January to see if it moved. Thanks."
+
+**Tips for this part**
+- This is the part that scores "root cause + recommendation". Name for each recommendation: **the format**, **the target prompt** and **the platform**. That's what the rubric checks.
+- Say "first, second, third" out loud, so the priority order is unmistakable.
+- If you don't have time for the closing bit, skip it. The analysis counts more than the follow-up.
 
 ---
 
