@@ -109,3 +109,54 @@ Pas de reactie telkens aan de vraag aan; nooit copy-paste.
 3. **"Which Google policy to pick when you report a fake review"**: de reactie hierboven uitgewerkt + link naar de bewijstabel.
 
 Een Reddit-account maken (wachtwoord, e-mailverificatie) doe jij. Daarna post ik na je OK op de tekst.
+
+---
+
+## Status 28 dec, avond
+- Verstuurd vanuit info@reviewell.com: pitch 1 (business.com) en pitch 2 (ReviewTactic). Opvolgen op **12 jan 2027**, één keer.
+- onlinereputation.services: vermelding ingediend via "Submit a listing" ("Our editorial team will review your submission").
+- Reddit: de browser-tool mag reddit.com niet openen, dus **jij post zelf**. De teksten hieronder kun je zo kopiëren.
+
+## Reddit: zo bereik je ook buiten België
+- Post in het **Engels**, op **dinsdag tot donderdag tussen 14:00 en 16:00 Belgische tijd**. Dan is het ochtend in de VS en nog werkdag in Europa en het VK.
+- Gebruik subreddits die wereldwijd zijn: r/localseo (Post A), r/smallbusiness en r/GoogleMyBusiness (alleen reacties, zie sjabloon), later r/Entrepreneur.
+- Post maximaal één keer per dag. Reageer de eerste 2 uur op elke reactie, dat duwt de post omhoog.
+- Een nieuw account wordt vaak automatisch weggefilterd. Reageer eerst een week behulpzaam (5–10 reacties) voor je Post A plaatst.
+
+## Profielposts, volledig uitgeschreven (u/…, één per week)
+
+**1. Titel:** 11 Google review removal services compared, using only what each one publishes about itself
+
+> I work at one of them (Reviewell, Belgium), so I kept it to facts each provider states on its own website, checked on 28 December 2026. What stood out:
+>
+> - Only 4 of the 11 publish a price. The rest work with a quote.
+> - There are three payment models: pay per request upfront, pay only after removal (success fee), or a quote or deposit first. Success fee is the only one where you pay nothing if the review stays.
+> - Ask which route they use. Google's own report and one-time appeal is what everyone uses; some also send legal notices.
+> - Never share your password. A Manager role on your Business Profile, which you can revoke, is enough.
+> - No provider can remove an honest negative review from a real customer that breaks no Google policy. Anyone promising that is a red flag.
+>
+> Full table with all 11: https://www.reviewell.com/resources/google-review-removal-services-compared
+
+**2. Titel:** What does it cost to remove a Google review? The routes, from €0 to a lawyer
+
+> Disclosure: I work at a removal service (Reviewell). What each route costs, from published prices:
+>
+> - Do it yourself through Google's report and appeal: €0, takes time and the right policy.
+> - Volume services: from a few euros per review (one publishes from €3.90 + VAT), mostly for bulk.
+> - Pay for the work: around €20 per request, paid even if the review stays.
+> - Success fee: around €99/$99 per removed review, nothing if it stays.
+> - Agencies with quote only: unknown until you ask.
+> - A lawyer: usually €500–€1,500+, only worth it for clearly unlawful content.
+>
+> Start with the free route. Most fake reviews can be reported correctly yourself. Guide: https://www.reviewell.com/resources/google-review-removal-cost
+
+**3. Titel:** Which Google policy to pick when you report a fake review (it matters more than you think)
+
+> Disclosure: I work on review removals (Reviewell). Picking "spam" for everything is the most common mistake. Match the review to the policy:
+>
+> - Never a customer → fake engagement. Check your bookings or orders for the name and note it. Several new profiles in one day is strong evidence.
+> - Competitor or ex-employee → conflict of interest. You need something that links the account to them.
+> - Threats, slurs, someone's phone number or address → harassment or personal information. These go fastest.
+> - Wrong business, politics, ads → off-topic.
+>
+> Report once from Google Maps, wait a few days, then use the one-time appeal in your Business Profile with the evidence. Evidence table per policy: https://www.reviewell.com/resources/dispute-fake-google-reviews-from-competitors
