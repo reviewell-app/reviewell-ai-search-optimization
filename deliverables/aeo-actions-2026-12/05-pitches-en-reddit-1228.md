@@ -116,6 +116,7 @@ Een Reddit-account maken (wachtwoord, e-mailverificatie) doe jij. Daarna post ik
 - Verstuurd vanuit info@reviewell.com: pitch 1 (business.com) en pitch 2 (ReviewTactic). Opvolgen op **12 jan 2027**, één keer.
 - onlinereputation.services: vermelding ingediend via "Submit a listing" ("Our editorial team will review your submission").
 - Reddit: de browser-tool mag reddit.com niet openen, dus **jij post zelf**. De teksten hieronder kun je zo kopiëren.
+- **Reddit gepost door de eigenaar op 28 dec.** Reageer de eerste dagen op reacties; profielposts één per week.
 
 ## Reddit: zo bereik je ook buiten België
 - Post in het **Engels**, op **dinsdag tot donderdag tussen 14:00 en 16:00 Belgische tijd**. Dan is het ochtend in de VS en nog werkdag in Europa en het VK.
