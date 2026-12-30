@@ -8,7 +8,7 @@
 
 **Portfolio:** https://reviewell-ai-search-optimization.vercel.app
 
-**Status gecontroleerd:** 16 november 2026
+**Status gecontroleerd:** 16 november 2026; certificeringen op 30 december 2026
 
 Dit dossier is niet verstuurd. Er is geen bevestigde Profound-partnerstatus en er wordt geen automatische toelating afgeleid uit certificeringen.
 
@@ -18,8 +18,8 @@ Dit dossier is niet verstuurd. Er is geen bevestigde Profound-partnerstatus en e
 | --- | --- |
 | AEO Foundation | [Geldig diploma van Philippe Godfroy](https://university.tryprofound.com/diplomas/08c0cfe5-4bea-4843-a9d7-46adcc2de92f), uitgegeven 9 november 2026, geldig tot 9 november 2027 |
 | Agent Engineering | [Geldig diploma van Philippe Godfroy](https://university.tryprofound.com/diplomas/247c8455-46b8-4af5-8462-a0ba0e37813a), uitgegeven 9 november 2026, geldig tot 9 november 2027 |
-| Marketing Engineering | Ontvangstmail van 8 november 2026; nog geen uitslag gevonden |
-| AEO Analytics | Ontvangstmail van 8 november 2026; nog geen uitslag gevonden |
+| Marketing Engineering | [Geldig diploma van Philippe Godfroy](https://university.tryprofound.com/diplomas/83bffe41-7477-43d1-80a8-5daa178c8b14), uitgegeven 30 december 2026, geldig tot 30 december 2027 |
+| AEO Analytics | [Geldig diploma van Philippe Godfroy](https://university.tryprofound.com/diplomas/5ce8225f-9c21-454f-a285-c8b7f87957cb), uitgegeven 30 december 2026, geldig tot 30 december 2027 |
 
 De diploma's zijn rechtstreeks bij Profound University geverifieerd. AI-hulp bij de voorbereidende materialen is vermeld. Een diploma verklaart niet ieder historisch codevoorbeeld in deze repository technisch werkend.
 

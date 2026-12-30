@@ -7,7 +7,9 @@
 **Live Production Platform:** [reviewell-ai-search-optimization.vercel.app](https://reviewell-ai-search-optimization.vercel.app)  
 **Public Repository:** [github.com/phlppgdfry/reviewell-ai-search-optimization](https://github.com/phlppgdfry/reviewell-ai-search-optimization)
 
-**Verified update — 2026-11-16:** AEO Foundation and Agent Engineering are awarded and valid through 9 November 2027, confirmed by email and the issuer's verification pages. Marketing Engineering and AEO Analytics have receipt emails dated 8 November; no result was found in the targeted mailbox search. See [verification evidence](../deliverables/certification-verification-2026-11-16.md). This supersedes the earlier unconfirmed status. The historical JSON import failure remains a separate artifact limitation. Materials were substantially prepared with AI assistance and require truthful disclosure.
+**Verified update — 2026-12-30:** all four certifications are awarded. Marketing Engineering (93%) and AEO Analytics (100%) passed on the resubmission of 28 December, confirmed by email and the issuer's verification pages. [Evidence](../deliverables/certification-verification-2026-12-30.md).
+
+**Earlier update — 2026-11-16 (superseded):** AEO Foundation and Agent Engineering are awarded and valid through 9 November 2027, confirmed by email and the issuer's verification pages. Marketing Engineering and AEO Analytics have receipt emails dated 8 November; no result was found in the targeted mailbox search. See [verification evidence](../deliverables/certification-verification-2026-11-16.md). This supersedes the earlier unconfirmed status. The historical JSON import failure remains a separate artifact limitation. Materials were substantially prepared with AI assistance and require truthful disclosure.
 
 ---
 
@@ -16,8 +18,8 @@
 | # | Certification Track | Level | Submitted Assets | Current evidence status |
 |---|---|---|---|---|
 | 1 | **AEO Foundation** | Beginner | Historical repository materials are not individually attested by the diploma | [Awarded; issuer-verified](https://university.tryprofound.com/diplomas/08c0cfe5-4bea-4843-a9d7-46adcc2de92f), valid through 2027-11-09 |
-| 2 | **Marketing Engineering Concepts** | Beginner | 6-step pipeline, agent demo and video | **Not passed: 60%** (pass 70%), result 2026-11-30. Resubmission package: `02-marketing-engineering/resubmission-2026-12/` |
-| 3 | **AEO Analytics** | Intermediate | Historical analytics report and video | **Not passed: 33%** (pass 70%), result 2026-11-30. Workspace config cleaned 2026-12-17; resubmission package: `03-aeo-analytics/resubmission-2026-12/` |
+| 2 | **Marketing Engineering Concepts** | Beginner | 6-step pipeline, agent demo and video | [Awarded: 93%; issuer-verified](https://university.tryprofound.com/diplomas/83bffe41-7477-43d1-80a8-5daa178c8b14), valid through 2027-12-30. First attempt 60% (2026-11-30); passed with `02-marketing-engineering/resubmission-2026-12/` |
+| 3 | **AEO Analytics** | Intermediate | Historical analytics report and video | [Awarded: 100%; issuer-verified](https://university.tryprofound.com/diplomas/5ce8225f-9c21-454f-a285-c8b7f87957cb), valid through 2027-12-30. First attempt 33% (2026-11-30); passed with `03-aeo-analytics/resubmission-2026-12/` |
 | 4 | **Agent Engineering** | Advanced | Historical JSON remains separately labeled for native-import limitations | [Awarded; issuer-verified](https://university.tryprofound.com/diplomas/247c8455-46b8-4af5-8462-a0ba0e37813a), valid through 2027-11-09 |
 
 ---

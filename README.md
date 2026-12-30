@@ -47,9 +47,9 @@ npm start
 
 ## 3. De 4 Profound University Certificeringen (`certifications/`)
 
-Gecontroleerd op 16 november 2026: **AEO Foundation en Agent Engineering officieel behaald**, beide geldig tot 9 november 2027. Marketing Engineering en AEO Analytics: inzending ontvangen, uitslag nog niet gevonden. [Diplomaverificatie en e-mailbewijs](./deliverables/certification-verification-2026-11-16.md). De onderstaande historische materialen behouden hun eigen labels en beperkingen.
+Gecontroleerd op 30 december 2026: **alle vier de certificeringen officieel behaald**. [AEO Foundation](https://university.tryprofound.com/diplomas/08c0cfe5-4bea-4843-a9d7-46adcc2de92f) (73%) en [Agent Engineering](https://university.tryprofound.com/diplomas/247c8455-46b8-4af5-8462-a0ba0e37813a) (75%) zijn geldig tot 9 november 2027; [Marketing Engineering](https://university.tryprofound.com/diplomas/83bffe41-7477-43d1-80a8-5daa178c8b14) (93%) en [AEO Analytics](https://university.tryprofound.com/diplomas/5ce8225f-9c21-454f-a285-c8b7f87957cb) (100%) tot 30 december 2027. De laatste twee zijn behaald met een tweede inzending. [Diplomaverificatie en e-mailbewijs](./deliverables/certification-verification-2026-12-30.md). De onderstaande historische materialen behouden hun eigen labels en beperkingen.
 
 1. [**Track 1 — AEO Foundation**](./certifications/01-aeo-foundation/SUBMISSION.md) *(Conceptantwoorden; actuele vereisten en bewijsstukken nog controleren)*
-2. [**Track 2 — Marketing Engineering**](./certifications/02-marketing-engineering/SUBMISSION.md) *(Systeemarchitectuur + 10-minuten presentatiescript)*
-3. [**Track 3 — AEO Analytics**](./certifications/03-aeo-analytics/SUBMISSION.md) *(Historisch oefenrapport met fictieve KPI’s; geen actuele nulmeting)*
+2. [**Track 2 — Marketing Engineering**](./certifications/02-marketing-engineering/SUBMISSION.md) *(Eerste concept; de geslaagde inzending staat in [`resubmission-2026-12/`](./certifications/02-marketing-engineering/resubmission-2026-12/))*
+3. [**Track 3 — AEO Analytics**](./certifications/03-aeo-analytics/SUBMISSION.md) *(Historisch oefenrapport met fictieve KPI’s; de geslaagde inzending met echte workspacecijfers staat in [`resubmission-2026-12/`](./certifications/03-aeo-analytics/resubmission-2026-12/))*
 4. [**Track 4 — Agent Engineering**](./certifications/04-agent-engineering/SUBMISSION.md) + [`reviewell-autonomous-aeo-agent.json`](./certifications/04-agent-engineering/reviewell-autonomous-aeo-agent.json) *(14 beschreven nodes; lokale structuurcontrole, platformimport afgewezen)*
